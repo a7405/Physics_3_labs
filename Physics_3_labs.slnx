@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Physics_3_labs/Physics_3_labs.vcxproj" Id="1393e72c-bb5f-42d3-a251-3782e2596271" />
+</Solution>
