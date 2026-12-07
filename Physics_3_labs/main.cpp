@@ -70,6 +70,7 @@ int main() {
             init_scene(objects);
             break;
           case (sf::Keyboard::R):
+            proj_start = 0;
             accum = 0;
             init_scene(objects);
             break;

@@ -16,7 +16,6 @@ Physics_3_labs/x64/
 # Compiled Dynamic libraries
 *.so
 *.dylib
-*.dll
 
 # Fortran module files
 *.mod
@@ -25,10 +24,8 @@ Physics_3_labs/x64/
 *.lai
 *.la
 *.a
-*.lib
 
 # Executables
-*.exe
 *.out
 *.app
 *.ipa
